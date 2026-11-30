@@ -24,7 +24,7 @@ Conducted security testing in a controlled local environment, identified web app
 
 ### Practical Learning
 
-- PortSwigger Web Security Academy – Hands-on lab practice
+- PortSwigger Web Security Academy – Completed multiple hands-on web security labs covering practical vulnerability testing.
 - OWASP Web Application Security Testing
 
 ### Connect With Me
