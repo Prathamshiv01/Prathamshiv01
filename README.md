@@ -18,9 +18,11 @@ I am focused on Web Application Security and Vulnerability Assessment and Penetr
 
 ### Projects
 
-**Hospital Management System – Web Application VAPT**
+### Featured Project
 
-Conducted security testing in a controlled local environment, identified web application security weaknesses, documented findings, and prepared a VAPT report with remediation recommendations.
+**[Hospital Management System – Web Application VAPT](https://github.com/Prathamshiv01/Hospital-Management-System-VAPT)**
+
+Performed hands-on web application security testing in a controlled local environment using Burp Suite Professional. Tested authentication, authorisation, input validation, session management, and common OWASP vulnerability categories. Documented findings in an Excel tracker and prepared a formal VAPT report with remediation recommendations.
 
 ### Practical Learning
 
