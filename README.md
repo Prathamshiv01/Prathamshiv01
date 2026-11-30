@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Pratham Shivhare
 
-<!--
-**Prathamshiv01/Prathamshiv01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring VAPT Analyst | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+I am focused on Web Application Security and Vulnerability Assessment and Penetration Testing (VAPT).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- Web Application Security Testing
+- Burp Suite Professional
+- OWASP Top 10
+- SQL Injection
+- Cross-Site Scripting (XSS)
+- Cross-Site Request Forgery (CSRF)
+- Broken Access Control and IDOR
+- HTTP Request and Response Analysis
+- Vulnerability Documentation and Reporting
+
+### Projects
+
+**Hospital Management System – Web Application VAPT**
+
+Conducted security testing in a controlled local environment, identified web application security weaknesses, documented findings, and prepared a VAPT report with remediation recommendations.
+
+### Practical Learning
+
+- PortSwigger Web Security Academy – Hands-on lab practice
+- OWASP Web Application Security Testing
+
+### Connect With Me
+
+- LinkedIn: https://linkedin.com/in/pratham-shivhare-4b7a13271
+- Email: prathamshivhare271@gmail.com
